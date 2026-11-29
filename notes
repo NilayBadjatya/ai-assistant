@@ -51,3 +51,5 @@ print(delta.content, end="", flush=True)
 open(path, "r", encoding='utf-8')
     Here encoding is a generalised language which system uses to transform characters into bytes because different machines like windows, mac may convert the same character into different bytes.
 
+Agentic RAG :- When AI Agent and LLM only decides whether to call RAG pipeline or not (More information on - https://www.ibm.com/think/topics/agentic-rag)
+

@@ -6,6 +6,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 from email.mime.text import MIMEText
 from Utilities.utilities import log
+from rag import search
 
 def get_current_time(country: str) -> str:
     """Returns the current time for a given time zone."""
@@ -90,6 +91,24 @@ def send_email(to: str, subject: str, body: str):
 
     return f"Email sent to {to}"
 
+def search_knowledge_base(user_query):
+    results = search(user_query, 2)
+
+    log(f"Knowledge base search : {user_query}")
+    for r in results:
+        log(f".    {r["score"]:.2f} - {r["source"]} #{r["chunk_id"]}")
+
+    blocks = []
+    for r in results:
+        sourceFileName = r["source"]
+        chunk_id = r["chunk_id"]
+        chunkText = r["text"]
+
+        header = f"{sourceFileName} - #{chunk_id}"
+        block = f"{header}\n{chunkText}"
+        blocks.append(block)
+
+    return "\n\n".join(blocks)
 
 tools = [
     {
@@ -166,6 +185,24 @@ tools = [
                 "additionalProperties" : False
             }
         }
+    },
+    {
+        "type" : "function",
+        "function" : {
+            "name" : "search_knowledge_base",
+            "description" :  "Searches the Zorvex Technologies company knowledge base: leave, medical, HR, hiring, tech, incident "
+                            "reports and travel expense policies. Use it for any question about company policies or documents. "
+                            "Returns the most relevant passages with their source.",
+           "parameters" : {
+               "type" : "object",
+               "properties" : {
+                     "user_query" : {
+                          "type" : "string",
+                          "description" : "The user's query to search in the knowledge base."
+                     }
+               }
+           }
+        }
     }
 ]
 
@@ -191,5 +228,6 @@ function_map = {
     "get_weather" : get_weather,
     "get_current_time" : get_current_time,
     "get_user_city" : get_user_city,
-    "send_email" : send_email
+    "send_email" : send_email,
+    "search_knowledge_base" : search_knowledge_base
 }  
