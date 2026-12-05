@@ -53,3 +53,5 @@ open(path, "r", encoding='utf-8')
 
 Agentic RAG :- When AI Agent and LLM only decides whether to call RAG pipeline or not (More information on - https://www.ibm.com/think/topics/agentic-rag)
 
+ChromaDB uses HNSW alogorithm : HNSW (Hierarchical Navigable Small World) is a graph-based algorithm used for fast approximate nearest neighbor (ANN) searches in high-dimensional vector spaces
+
