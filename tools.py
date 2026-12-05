@@ -96,7 +96,7 @@ def search_knowledge_base(user_query):
 
     log(f"Knowledge base search : {user_query}")
     for r in results:
-        log(f".    {r["score"]:.2f} - {r["source"]} #{r["chunk_id"]}")
+        log(f".    {r['score']:.2f} - {r['source']} #{r['chunk_id']}")
 
     blocks = []
     for r in results:
