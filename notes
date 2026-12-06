@@ -55,3 +55,5 @@ Agentic RAG :- When AI Agent and LLM only decides whether to call RAG pipeline o
 
 ChromaDB uses HNSW alogorithm : HNSW (Hierarchical Navigable Small World) is a graph-based algorithm used for fast approximate nearest neighbor (ANN) searches in high-dimensional vector spaces
 
+In mac and linux we use / (forward slash) in the file path names but in windows we use \ (backward slash)
+to overcome this problem we uses os.path.join() command of python which itself creates file path names according to the OS.
