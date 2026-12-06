@@ -1,3 +1,18 @@
 openai
 python-dotenv
 requests
+numpy
+chromadb==0.3.23
+pydantic<2
+
+
+--.env file values--
+BASE_URL='http://localhost:11434/v1'
+API_KEY='your_api_key_here'
+MODEL='qwen3:4b'
+EMAIL_ADDRESS='frenzyop17@gmail.com'
+EMAIL_APP_PASSWORD='vtjvamhvejavhhwk'
+DEBUG=True
+EMBEDDING_MODEL='nomic-embed-text'
+KB_FOLDER='/Users/nilay.b/ai-assistant/knowledge_base'
+VECTOR_STORE_PATH='/Users/nilay.b/ai-assistant/vector_store'
