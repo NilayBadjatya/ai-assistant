@@ -57,3 +57,13 @@ ChromaDB uses HNSW alogorithm : HNSW (Hierarchical Navigable Small World) is a g
 
 In mac and linux we use / (forward slash) in the file path names but in windows we use \ (backward slash)
 to overcome this problem we uses os.path.join() command of python which itself creates file path names according to the OS.
+
+M (Model) -> Represents ai models
+C (Context) -> Extra info and abilities we give to the model beyond its training
+P (Protocol) -> Agreed rules on how programs can talk to each other
+
+Ya phir agar aur bhi achhe tareeke se iska definition nikala jaaye, to it is an open standard for how an AI application finds and uses tools and data that live outside it.
+
+MCP ne is cheez ki possibility create kar di ki hamara jo AI agent hamare machine mein chal raha hai, wo aise tools ko bhi ya information ko bhi use kar sakta hai jo kahin bahar hai, internet mein kahin doosri jagah hai. Ye isko bhi use kar sakta hai, call kar sakta hai, uska result ko istemal kar sakta hai. Okay, to MCP ne ek 
+
+Anthropic open source MCP (Nov 2024), this was an internal project of theirs.
