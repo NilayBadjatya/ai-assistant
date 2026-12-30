@@ -31,7 +31,7 @@ It lets you insert the values of Python variables or expressions directly into a
 
 pip stands for "Pip Installs Packages." It's Python's package manager, which you use to install, update, and manage external Python libraries.
 
-"""Fetch current weather for a city.""" -> This is a docstring. It documents the purpose of the function. Python doesn't execute it as a command.
+"""Fetch current weather for a city.""" -> This is a docstring. It documents the purpose of the function. Python doesn't execute it as a command. Comments like "#" in pyhton , "//" in C++/Java are ignored during compilation but docstrings are not. While creating mcp server the description fetched by the server is fetched from this docstring content.
 
 Importing should follow this pattern
 #Standard Library imports
@@ -67,3 +67,6 @@ Ya phir agar aur bhi achhe tareeke se iska definition nikala jaaye, to it is an 
 MCP ne is cheez ki possibility create kar di ki hamara jo AI agent hamare machine mein chal raha hai, wo aise tools ko bhi ya information ko bhi use kar sakta hai jo kahin bahar hai, internet mein kahin doosri jagah hai. Ye isko bhi use kar sakta hai, call kar sakta hai, uska result ko istemal kar sakta hai.
 
 Anthropic open source MCP (Nov 2024), this was an internal project of theirs.
+
+A DECORATOR is a function that takes another function as an argument, adds extra functionality to it, and returns a new function without modifying the original function's code.
+(A decorator takes a function (or callable) as input, extends its behaviour, and returns a callable.)
