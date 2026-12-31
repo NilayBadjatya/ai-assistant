@@ -70,3 +70,23 @@ Anthropic open source MCP (Nov 2024), this was an internal project of theirs.
 
 A DECORATOR is a function that takes another function as an argument, adds extra functionality to it, and returns a new function without modifying the original function's code.
 (A decorator takes a function (or callable) as input, extends its behaviour, and returns a callable.)
+
+Python provides three standard communication streams:
+    Stream	Purpose
+    1. stdin	Receives input
+    2. stdout	Sends normal output
+    3. stderr	Sends errors, logs and debugging information
+Why is stderr used in MCP servers?
+When using stdio transport:
+- stdout is reserved for MCP client-server communication.
+- stderr is used for debugging and logging.
+Using normal print() can interfere with MCP communication.
+Remember: print() uses stdout by default. Use file=sys.stderr to send debugging messages through stderr.
+
+async def defines an asynchronous function, also called a coroutine function.
+The important difference is that calling a normal function executes it, whereas calling an asynchronous function produces a coroutine object that needs to be awaited or scheduled to run.
+1. Synchronous: Wait for an operation to finish before proceeding.
+2. Asynchronous: Pause while waiting and allow other tasks to make progress.
+3. Async is especially useful for I/O-bound operations like API calls, network communication, and database queries.
+
+The with statement is used for resource management. It automatically handles cleanup when we leave the block.
