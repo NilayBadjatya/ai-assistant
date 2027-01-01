@@ -66,6 +66,8 @@ Ya phir agar aur bhi achhe tareeke se iska definition nikala jaaye, to it is an 
 
 MCP ne is cheez ki possibility create kar di ki hamara jo AI agent hamare machine mein chal raha hai, wo aise tools ko bhi ya information ko bhi use kar sakta hai jo kahin bahar hai, internet mein kahin doosri jagah hai. Ye isko bhi use kar sakta hai, call kar sakta hai, uska result ko istemal kar sakta hai.
 
+A MCP server should be self contained, it should not ask clients for something.
+
 Anthropic open source MCP (Nov 2024), this was an internal project of theirs.
 
 A DECORATOR is a function that takes another function as an argument, adds extra functionality to it, and returns a new function without modifying the original function's code.
