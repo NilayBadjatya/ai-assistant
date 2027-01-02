@@ -90,5 +90,7 @@ The important difference is that calling a normal function executes it, whereas 
 1. Synchronous: Wait for an operation to finish before proceeding.
 2. Asynchronous: Pause while waiting and allow other tasks to make progress.
 3. Async is especially useful for I/O-bound operations like API calls, network communication, and database queries.
+async def -> we need an event loop to run it
+await -> wait for the results while the event loop does other work in the meantime.
 
 The with statement is used for resource management. It automatically handles cleanup when we leave the block.
